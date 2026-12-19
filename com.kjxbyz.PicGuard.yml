@@ -2,7 +2,7 @@ id: com.kjxbyz.PicGuard
 
 # https://docs.flatpak.org/en/latest/available-runtimes.html
 runtime: org.freedesktop.Platform
-runtime-version: '25.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: picguard
 
@@ -23,25 +23,25 @@ modules:
   - name: picguard
     buildsystem: simple
     build-commands:
-      - bsdtar -Oxf picguard.deb data.tar.zst | bsdtar -xf -
+      - bsdtar -Oxf picguard.deb data.tar.xz | bsdtar -xf -
       - install -Dm755 opt/picguard/picguard /app/bin/picguard
       - cp -r opt/picguard/data opt/picguard/lib /app/bin/
 
       - desktop-file-edit --remove-key=Version --set-key=Terminal --set-value='false'
-        --set-icon='com.kjxbyz.PicGuard' "usr/share/applications/picguard.desktop"
-      - install -Dm644 usr/share/applications/picguard.desktop /app/share/applications/com.kjxbyz.PicGuard.desktop
+        --set-icon='com.kjxbyz.PicGuard' "usr/share/applications/com.kjxbyz.PicGuard.desktop"
+      - install -Dm644 usr/share/applications/com.kjxbyz.PicGuard.desktop /app/share/applications/com.kjxbyz.PicGuard.desktop
 
-      - install -Dm644 usr/share/icons/hicolor/128x128/apps/picguard.png /app/share/icons/hicolor/128x128/apps/com.kjxbyz.PicGuard.png
-      - install -Dm644 usr/share/icons/hicolor/256x256/apps/picguard.png /app/share/icons/hicolor/256x256/apps/com.kjxbyz.PicGuard.png
+      - install -Dm644 usr/share/icons/hicolor/128x128/apps/com.kjxbyz.PicGuard.png /app/share/icons/hicolor/128x128/apps/com.kjxbyz.PicGuard.png
+      - install -Dm644 usr/share/icons/hicolor/256x256/apps/com.kjxbyz.PicGuard.png /app/share/icons/hicolor/256x256/apps/com.kjxbyz.PicGuard.png
 
-      - install -Dm644 usr/share/metainfo/picguard.metainfo.xml /app/share/appdata/com.kjxbyz.PicGuard.metainfo.xml
+      - install -Dm644 usr/share/metainfo/com.kjxbyz.PicGuard.metainfo.xml /app/share/appdata/com.kjxbyz.PicGuard.metainfo.xml
     sources:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/picguard/picguard/releases/download/v6.0.0.502/picguard-6.0.0.502-linux-amd64.deb
+        url: https://github.com/picguard/picguard/releases/download/v6.0.1.503/picguard-6.0.1.503-linux-amd64.deb
         dest-filename: picguard.deb
-        sha256: 2cf9a370fe312cbfa21c2d30e89fbc317fa725dc6797ad65261e2fdc81fde742
+        sha256: 45e44f2f43f8104c3cf55ada3e2402cdcca6aea70b1981b48f0c3169018c6bf9
         x-checker-data:
           type: json
           url: https://api.github.com/repos/picguard/picguard/releases/latest
@@ -52,9 +52,9 @@ modules:
       - type: file
         only-arches:
           - aarch64
-        url: https://github.com/picguard/picguard/releases/download/v6.0.0.502/picguard-6.0.0.502-linux-aarch64.deb
+        url: https://github.com/picguard/picguard/releases/download/v6.0.1.503/picguard-6.0.1.503-linux-aarch64.deb
         dest-filename: picguard.deb
-        sha256: 8745de176d2251ce5620c0067214a16c77a56b5ad420c518255401d078ec245c
+        sha256: df0c3be344d94ef3582c2eb68082b9f4573030d67de526dbd29cc39e689e9179
         x-checker-data:
           type: json
           url: https://api.github.com/repos/picguard/picguard/releases/latest
