@@ -28,13 +28,13 @@ modules:
       - cp -r opt/picguard/data opt/picguard/lib /app/bin/
 
       - desktop-file-edit --remove-key=Version --set-key=Terminal --set-value='false'
-        --set-icon='com.kjxbyz.PicGuard' "usr/share/applications/picguard.desktop"
-      - install -Dm644 usr/share/applications/picguard.desktop /app/share/applications/com.kjxbyz.PicGuard.desktop
+        --set-icon='com.kjxbyz.PicGuard' "usr/share/applications/com.kjxbyz.PicGuard.desktop"
+      - install -Dm644 usr/share/applications/com.kjxbyz.PicGuard.desktop /app/share/applications/com.kjxbyz.PicGuard.desktop
 
-      - install -Dm644 usr/share/icons/hicolor/128x128/apps/picguard.png /app/share/icons/hicolor/128x128/apps/com.kjxbyz.PicGuard.png
-      - install -Dm644 usr/share/icons/hicolor/256x256/apps/picguard.png /app/share/icons/hicolor/256x256/apps/com.kjxbyz.PicGuard.png
+      - install -Dm644 usr/share/icons/hicolor/128x128/apps/com.kjxbyz.PicGuard.png /app/share/icons/hicolor/128x128/apps/com.kjxbyz.PicGuard.png
+      - install -Dm644 usr/share/icons/hicolor/256x256/apps/com.kjxbyz.PicGuard.png /app/share/icons/hicolor/256x256/apps/com.kjxbyz.PicGuard.png
 
-      - install -Dm644 usr/share/metainfo/picguard.metainfo.xml /app/share/appdata/com.kjxbyz.PicGuard.metainfo.xml
+      - install -Dm644 usr/share/metainfo/com.kjxbyz.PicGuard.metainfo.xml /app/share/appdata/com.kjxbyz.PicGuard.metainfo.xml
     sources:
       - type: file
         only-arches:
