@@ -23,7 +23,7 @@ modules:
   - name: picguard
     buildsystem: simple
     build-commands:
-      - bsdtar -Oxf picguard.deb data.tar.zst | bsdtar -xf -
+      - bsdtar -Oxf picguard.deb data.tar.xz | bsdtar -xf -
       - install -Dm755 opt/picguard/picguard /app/bin/picguard
       - cp -r opt/picguard/data opt/picguard/lib /app/bin/
 
