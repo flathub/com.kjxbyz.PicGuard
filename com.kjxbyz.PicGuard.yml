@@ -39,9 +39,9 @@ modules:
       - type: file
         only-arches:
           - x86_64
-        url: https://github.com/picguard/picguard/releases/download/v6.0.0.502/picguard-6.0.0.502-linux-amd64.deb
+        url: https://github.com/picguard/picguard/releases/download/v6.0.1.503/picguard-6.0.1.503-linux-amd64.deb
         dest-filename: picguard.deb
-        sha256: 2cf9a370fe312cbfa21c2d30e89fbc317fa725dc6797ad65261e2fdc81fde742
+        sha256: 45e44f2f43f8104c3cf55ada3e2402cdcca6aea70b1981b48f0c3169018c6bf9
         x-checker-data:
           type: json
           url: https://api.github.com/repos/picguard/picguard/releases/latest
@@ -52,9 +52,9 @@ modules:
       - type: file
         only-arches:
           - aarch64
-        url: https://github.com/picguard/picguard/releases/download/v6.0.0.502/picguard-6.0.0.502-linux-aarch64.deb
+        url: https://github.com/picguard/picguard/releases/download/v6.0.1.503/picguard-6.0.1.503-linux-aarch64.deb
         dest-filename: picguard.deb
-        sha256: 8745de176d2251ce5620c0067214a16c77a56b5ad420c518255401d078ec245c
+        sha256: df0c3be344d94ef3582c2eb68082b9f4573030d67de526dbd29cc39e689e9179
         x-checker-data:
           type: json
           url: https://api.github.com/repos/picguard/picguard/releases/latest
